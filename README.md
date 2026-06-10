@@ -1,63 +1,28 @@
-# 👋 Hi, I'm Bhavesh Sachin Thapar
+# Bhavesh Thapar
 
-I'm a Computer Science student at the University of Maryland with a passion for building intelligent, user-focused software. I enjoy working across the full stack, whether it’s designing interactive frontends, writing scalable APIs, or integrating machine learning into real-world applications. I care deeply about writing clean, maintainable code and using technology to solve meaningful problems.
+CS (B.S./M.S.) @ University of Maryland · SWE Intern @ Visa · ML research @ UMIACS
 
-Currently, I’m seeking **Software Engineering or Machine Learning Engineering internships** that allow me to apply my knowledge and build products that make a tangible impact.
+I build systems that ship with proof — benchmarks, fuzzers, and fault injection live next to the code they test.
 
----
+## Currently
 
-## 🛠️ What I Work With
+- Building LLM-powered document-processing infrastructure at Visa (Java/Spring Boot)
+- Co-first author, **CVPR 2026 Workshop** — multi-center COVID-19 classification from chest CT ([paper](https://openaccess.thecvf.com/content/CVPR2026W/PHAROS-AIF-MIH/papers/Thapar_A_Heterogeneous_Ensemble_for_Multi-Center_COVID-19_Classification_from_Chest_CT_CVPRW_2026_paper.pdf))
 
-### 💻 Languages  
-Python · Java · C++ · C# · JavaScript · TypeScript · SQL · C · Assembly (AVR) · Rust · Bash · OCaml · R
+## Flagship work
 
-### 🌐 Web & App Development  
-React.js · Next.js · Node.js · Express.js · Spring Boot · Flask · FastAPI · Django · GraphQL · REST APIs · Vite · Tailwind CSS · Jest
+| Project | What it is | Receipts |
+|---|---|---|
+| [LazerBook](https://github.com/BhaveshThapar/LazerBook) | Limit-order-book matching engine (C++23) | 29.4M ops/sec at p99 < 250 ns; 385M libFuzzer executions under ASan/UBSan, zero crashes |
+| [lsm_kv](https://github.com/BhaveshThapar/LSM-Tree-Key-Value-Storage-Engine) | LSM-tree storage engine, from scratch (Rust) | ~648K writes/sec (64–111% of RocksDB on write-heavy YCSB); zero acknowledged writes lost under SIGKILL fault injection |
+| [TerpAdvisor](https://github.com/BhaveshThapar/TerpAdvisor) | Schedule generator + course recommender for UMD (FastAPI/Next.js) | CSP solver with forward checking, interval-tree conflict detection, seven-factor recommendation engine over live PlanetTerp/umd.io data |
+| [Multi-Source COVID-19 Detection](https://github.com/BhaveshThapar/Multi-Source-Covid-19-Detection) | 9-model heterogeneous ensemble for chest-CT classification (PyTorch) | 0.928 macro F1 across 4 hospital centers — CVPR 2026 Workshop |
 
-### 🧠 Machine Learning & AI  
-scikit-learn · TensorFlow · PyTorch · Keras · Hugging Face Transformers · Pandas · NumPy · Matplotlib · Seaborn · TF-IDF · Clustering · Entity Recognition · LLMs (Gemini, OpenAI)
 
-### 🗄️ Databases & Data Tools  
-PostgreSQL · MongoDB · MySQL · Redis · Supabase · Firebase · NoSQL · ACID Transactions · ORM Optimization
+## Stack
 
-### ⚙️ DevOps & Deployment  
-Docker · Kubernetes · Git · GitHub Actions · AWS EC2/S3 · CI/CD · Linux · Vercel · Railway · Netlify · Postman · Prometheus · Grafana · Microservices · Distributed Systems · System Design · Asynchronous Processing
+Java · Python · Rust · C++ · Go · TypeScript — Spring Boot, FastAPI, PyTorch, PostgreSQL, Redis, Docker/Kubernetes, AWS
 
-🔐 Security
-JWT Authentication · OAuth 2.0 · API Security Best Practices
+## Reach me
 
-### 🔍 Data Collection & Web Scraping  
-BeautifulSoup · Selenium · PRAW · ChromeDriver
-
----
-
-## 💡 Projects I'm Proud Of
-
-### 💻 LLM Gateway
-A production-grade, multi-tenant API gateway for managing, optimizing, and observing large language model (LLM) usage at scale
-- Built with Java, Spring Boot, PostgreSQL, Redis, pgvector, and Docker
-- Reduces LLM API costs by 40–60% through exact-match and semantic caching with vector similarity search
-- Provides real-time analytics, cost tracking, budget alerts, and rate limiting across multiple LLM providers
-
-### 🧠 [UMD Professor Analyzer](https://umd-professor-analyzer.vercel.app/)  
-An AI-powered platform that helps UMD students explore professors using live data and natural language analysis  
-- Built with React, Spring Boot, FastAPI, PostgreSQL, and Docker Compose  
-- Scrapes 15K+ reviews from Reddit, Coursicle, and RateMyProfessors  
-- Uses Google Gemini AI for summarization, sentiment analysis, and question answering  
-
-### 🏋️‍♂️ [HerculesAI](https://github.com/BhaveshThapar/HerculesAI)  
-A personalized fitness app that delivers workout and meal plans using real machine learning  
-- Built with React, Flask, Supabase, and scikit-learn  
-- Recommends content using TF-IDF, clustering, and multi-factor scoring  
-- <350ms response time and 87% top-3 relevance in user testing  
----
-
-## 🚀 What I'm Passionate About
-
-I love building at the intersection of **AI, data, and real-world utility**. Whether it's analyzing thousands of reviews, deploying machine learning models into production, or designing smooth user experiences, I’m driven by solving real problems with software. I’m always curious, always learning, and always excited to work on projects that have an impact.
-
----
-
-📫 **Let’s Connect**  
-- 💼 [LinkedIn](https://www.linkedin.com/in/bhavesh-thapar)  
-- 📬 [Email](mailto:s.thapar1212@gmail.com)
+[bthapar@terpmail.umd.edu](mailto:bthapar@terpmail.umd.edu) · [LinkedIn](https://linkedin.com/in/bhavesh-thapar)
