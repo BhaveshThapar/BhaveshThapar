@@ -1,28 +1,32 @@
 # Bhavesh Thapar
 
-CS (B.S./M.S.) @ University of Maryland · SWE Intern @ Visa · ML research @ UMIACS
+I’m in the combined B.S./M.S. computer science program at the University of Maryland. I build distributed systems and storage engines, and I research machine learning for medical imaging at UMIACS.
 
-I build systems that ship with proof — benchmarks, fuzzers, and fault injection live next to the code they test.
+## Keel
 
-## Currently
+[Keel](https://github.com/BhaveshThapar/Keel) is a five-node Raft-replicated key-value store in Rust, built on an [LSM-tree storage engine](https://github.com/BhaveshThapar/LSM-Tree-Key-Value-Storage-Engine) I wrote from scratch. It supports exactly-once client sessions, linearizable reads through ReadIndex, and resumable snapshot transfers.
 
-- Building LLM-powered document-processing infrastructure at Visa (Java/Spring Boot)
-- Co-first author, **CVPR 2026 Workshop** — multi-center COVID-19 classification from chest CT ([paper](https://openaccess.thecvf.com/content/CVPR2026W/PHAROS-AIF-MIH/papers/Thapar_A_Heterogeneous_Ensemble_for_Multi-Center_COVID-19_Classification_from_Chest_CT_CVPRW_2026_paper.pdf))
+- **Correctness:** Checked linearizability with Porcupine on histories from network partition and crash tests. A deterministic simulator checked five Raft safety properties across 30,000 fault seeds and uncovered 14 documented implementation bugs.
+- **Performance:** Sustained **125K 1 KB writes/sec at 4.2 ms p99 latency** on NVMe with group-commit fsync.
 
-## Flagship work
+## Other projects
 
-| Project | What it is | Receipts |
-|---|---|---|
-| [LazerBook](https://github.com/BhaveshThapar/LazerBook) | Limit-order-book matching engine (C++23) | 29.4M ops/sec at p99 < 250 ns; 385M libFuzzer executions under ASan/UBSan, zero crashes |
-| [lsm_kv](https://github.com/BhaveshThapar/LSM-Tree-Key-Value-Storage-Engine) | LSM-tree storage engine, from scratch (Rust) | ~648K writes/sec (64–111% of RocksDB on write-heavy YCSB); zero acknowledged writes lost under SIGKILL fault injection |
-| [TerpAdvisor](https://github.com/BhaveshThapar/TerpAdvisor) | Schedule generator + course recommender for UMD (FastAPI/Next.js) | CSP solver with forward checking, interval-tree conflict detection, seven-factor recommendation engine over live PlanetTerp/umd.io data |
-| [Multi-Source COVID-19 Detection](https://github.com/BhaveshThapar/Multi-Source-Covid-19-Detection) | 9-model heterogeneous ensemble for chest-CT classification (PyTorch) | 0.928 macro F1 across 4 hospital centers — CVPR 2026 Workshop |
+- **[LazerBook](https://github.com/BhaveshThapar/LazerBook)**: A C++23 limit-order-book matching engine. It replayed 5 million NASDAQ ITCH messages at **29.4M messages/sec** with **sub-250 ns p99 matching-path latency** in a pinned-core benchmark. I differential-tested its output against a reference engine.
+- **[TerpAdvisor](https://github.com/BhaveshThapar/TerpAdvisor)**: A course planner for UMD students that tracks degree requirements, checks prerequisites, recommends courses, and generates conflict-free schedules with a constraint solver.
 
+## Research at UMIACS
 
-## Stack
+**Position Priors Confound Weakly Supervised CT Localization** · Research manuscript with Mohammad Nayeem Teli
 
-Java · Python · Rust · C++ · Go · TypeScript — Spring Boot, FastAPI, PyTorch, PostgreSQL, Redis, Docker/Kubernetes, AWS
+In a preregistered study, we tested whether attention maps trained with scan-level labels could locate lesions in individual chest CT scans. On LIDC-IDRI, a baseline that used only location scored **0.854 whole-volume AUC**, compared with **0.825** for slot attention. Evaluating slot attention within the lung dropped its AUC to **0.556**. [Code and experiments](https://github.com/BhaveshThapar/SlotMIL)
 
-## Reach me
+**A Heterogeneous Ensemble for Multi-Center COVID-19 Classification from Chest CT Scans** · Co-first author, CVPR 2026 PHAROS-AIF-MIH Workshop
 
-[bthapar@terpmail.umd.edu](mailto:bthapar@terpmail.umd.edu) · [LinkedIn](https://linkedin.com/in/bhavesh-thapar)
+Our nine-model ensemble reached **0.928 macro F1** across four hospital centers, **3.1 points** above its best individual model. [Paper](https://arxiv.org/abs/2603.14621) · [Code](https://github.com/BhaveshThapar/Multi-Source-Covid-19-Detection)
+
+## Experience
+
+- **Visa · Software Engineering Intern, Summer 2026**: Built a Java/Spring Boot model router that reduced average model cost by **70%** compared with sending every document to Sonnet. Built a pipeline that converts **16+ financial document formats** to ISO 20022 using reusable mapping specifications.
+- **Hack4Impact-UMD · Engineering Tech Lead**: Led a 10-person team that shipped a mobile app for Friends of the Mount Vernon Trail. In timed user tests, the app reduced task completion time by about two-thirds compared with the previous paper-and-email workflow. [Project](https://github.com/Hack4Impact-UMD/mount-vernon-trail)
+
+[LinkedIn](https://www.linkedin.com/in/bhavesh-thapar/) · [Email](mailto:bthapar@terpmail.umd.edu)
